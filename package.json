@@ -1,0 +1,43 @@
+{
+  "name": "apple-music-cli",
+  "version": "0.1.0",
+  "description": "Manage local Apple Music (Music.app) playlists from the shell. macOS only, no auth.",
+  "type": "module",
+  "bin": {
+    "apple-music": "music.mjs"
+  },
+  "files": [
+    "music.mjs",
+    "jxa/bridge.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node music.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "os": [
+    "darwin"
+  ],
+  "keywords": [
+    "apple-music",
+    "music.app",
+    "playlist",
+    "macos",
+    "jxa",
+    "osascript",
+    "cli"
+  ],
+  "license": "MIT",
+  "author": "Chris Hartmann",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chriha/apple-music-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/chriha/apple-music-cli/issues"
+  },
+  "homepage": "https://github.com/chriha/apple-music-cli#readme"
+}
